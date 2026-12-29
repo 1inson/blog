@@ -9,7 +9,7 @@ import { LinkPreset } from "./types/config";
 
 export const siteConfig: SiteConfig = {
 	title: "Linson's Blog",
-	subtitle: "学习技术 改变人生",
+	subtitle: "喵喵喵",
 	themeColor: {
 		hue: 275, // Default hue for the theme color, from 0 to 360. e.g. red: 0, teal: 200, cyan: 250, pink: 345
 		fixed: false, // Hide the theme color picker for visitors
@@ -60,7 +60,7 @@ export const navBarConfig: NavBarConfig = {
 export const profileConfig: ProfileConfig = {
 	avatar: "/avatar.webp", // Relative to the /src directory. Relative to the /public directory if it starts with '/' 原assets/images/demo-avatar.png,可选https://q2.qlogo.cn/headimg_dl?dst_uin=189563385&spec=0
 	name: "Linson",
-	bio: "学习技术，记录成长",
+	bio: "Transmuted with reason.",
 	links: [
 		/*{
 			name: "Twitter",
@@ -79,22 +79,28 @@ export const profileConfig: ProfileConfig = {
 			icon: "fa6-brands:github",
 			url: "https://github.com/1inson",
 		},
-		/*{
+		{
 			name: "Telegram",
 			icon: "fa6-brands:telegram",
-			url: "https://t.me/yCENzh",
+			url: "https://t.me/linsonaaa",
 		},
+		/*
 		{
 			name: "开往",
 			icon: "fa6-solid:train-subway",
 			url: "https://www.travellings.cn/train.html",
-		},*/
+		},
+		*/
 		{
 			name: "LinkedIn",
 		    icon: "fa6-brands:linkedin",
 			url: "https://www.linkedin.com/in/%E6%98%8E%E6%A3%AE-%E6%9E%97-linson/",
 		},
-		
+				{
+			name: "Email",
+			icon: "fa6-solid:envelope", // 如果想要 Gmail 的 M 图标可换成 "mdi:gmail"
+			url: "mailto:linsonaaa@gmail.com",
+		},
 	],
 };
 
